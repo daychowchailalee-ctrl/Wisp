@@ -1,0 +1,6 @@
+{
+  "name": "my-wisp",
+  "version": "1.0.0",
+  "scripts": { "start": "node server.js" },
+  "dependencies": { "wisp-server-node": "^1.1.7" }
+}
